@@ -44,6 +44,7 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1917" height="957" alt="image" src="https://github.com/user-attachments/assets/ee808912-0fb7-4dda-a60a-71b5ad97e5d6" />
 
 ### Name:Manimaran T
 ### Register Number:26012897
